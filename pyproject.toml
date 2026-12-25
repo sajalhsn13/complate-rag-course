@@ -4,4 +4,10 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "bs4>=0.0.2",
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "pymupdf>=1.28.2",
+    "pypdf>=7.4.2",
+]
