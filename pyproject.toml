@@ -9,6 +9,7 @@ dependencies = [
     "langchain>=1.7.1",
     "langchain-community>=0.4.2",
     "langchain-openai>=1.8.11",
+    "pageindex>=0.8.13",
     "pymupdf>=1.28.2",
     "pypdf>=7.4.2",
     "qdrant-client>=1.21.0",
